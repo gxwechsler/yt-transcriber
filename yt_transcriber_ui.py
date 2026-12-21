@@ -220,7 +220,7 @@ def render_review_phase():
             "_idx": None  # Hide index column
         },
         hide_index=True,
-        use_container_width=True,
+        width="stretch",
         num_rows="fixed"
     )
     
@@ -249,14 +249,14 @@ def render_review_phase():
     col1, col2, col3 = st.columns([1, 1, 3])
     
     with col1:
-        back_btn = st.button("← Back", use_container_width=True)
+        back_btn = st.button("← Back", width="stretch")
     
     with col2:
         save_btn = st.button(
             f"💾 Save {selected_count} Video(s)",
             type="primary",
             disabled=selected_count == 0,
-            use_container_width=True
+            width="stretch"
         )
     
     if back_btn:
